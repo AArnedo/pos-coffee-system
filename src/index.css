@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/*
+  Tokens de diseño del TPV (sacados del boceto).
+  Cada --color-* genera utilidades: bg-*, text-*, border-*, ring-*...
+  Ej: --color-ink → bg-ink, text-ink, border-ink
+*/
+@theme {
+  /* ── Tipografía ── */
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* ── Neutros (base de toda la interfaz) ───── */
+  --color-ink: #1f1a17;        /* texto principal, botones oscuros, pills activas */
+  --color-muted: #6b635d;      /* texto secundario, labels, iconos inactivos */
+  --color-disabled: #8c857e;   /* botón Cobrar deshabilitado */
+  --color-canvas: #f2f1ee;     /* fondo de la app, fondo de botones +/- */
+  --color-surface: #ffffff;    /* tarjetas, panel de pedido */
+  --color-line: #e4e1db;       /* bordes de inputs, pills, separadores */
+  --color-line-soft: #e9e6e0;  /* bordes de tarjetas de producto */
+
+  /* ── Acento (verde) ───────────────────────── */
+  --color-accent: #2f5d46;       /* botón Cobrar, selección, focus */
+  --color-accent-dark: #23483a;  /* texto sobre fondos verdes claros */
+  --color-accent-soft: #e6efe9;  /* modificador activo, check de cobrado */
+  --color-accent-tint: #f1f5f2;  /* línea seleccionada, método de pago activo */
+  --color-accent-avatar: #dce7e0;/* avatar del barista */
+  --color-accent-hover: #c9d9cf; /* borde de tarjeta en hover */
+
+  /* ── Categorías (fondo del icono / color del icono) ── */
+  --color-cafe-bg: #f1e7dd;
+  --color-cafe: #7a4e2d;
+  --color-te-bg: #e5efe6;
+  --color-te: #2f5d46;
+  --color-frias-bg: #e3ecf4;
+  --color-frias: #2d5677;
+  --color-bolleria-bg: #f6ebd5;
+  --color-bolleria: #87602a;
+  --color-brunch-bg: #f3e3e0;
+  --color-brunch: #8a3f33;
+
+  /* ── Sombras ──────────────────────────────── */
+  --shadow-card: 0 8px 20px rgb(31 26 23 / 0.06);
+  --shadow-panel: 0 1px 2px rgb(31 26 23 / 0.06), 0 14px 36px rgb(31 26 23 / 0.07);
+  --shadow-pill: 0 1px 3px rgb(31 26 23 / 0.12);
+}
+
+/* Estilos base globales */
+@layer base {
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+
+  button {
+    @apply cursor-pointer disabled:cursor-not-allowed;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
