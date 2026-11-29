@@ -7,7 +7,7 @@ type CategoryFilterProps = {
 
 export const CategoryFilter = ({activeCategory, onCategoryChange}: CategoryFilterProps) => {
   return (
-    <div className='flex gap-6 p-2'>
+    <div className='w-full flex gap-6 p-2'>
         {categories.map((category) =>(
           <button 
           key={category.id}
