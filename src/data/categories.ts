@@ -1,5 +1,8 @@
+export type ProductCategory = 'coffee' | 'tea' | 'cold' | 'bakery' | 'brunch'
+export type CategoryId = ProductCategory | 'all'
+
 export type Category = {
-    id: string;
+    id: CategoryId;
     label: string;
 }
 

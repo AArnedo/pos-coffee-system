@@ -1,8 +1,8 @@
-import { categories } from '../../data/categories'
+import { categories, type CategoryId } from '../../data/categories'
 
 type CategoryFilterProps = {
-  activeCategory: string,
-  onCategoryChange: (id: string) => void,
+  activeCategory: CategoryId,
+  onCategoryChange: (id: CategoryId) => void,
 }
 
 export const CategoryFilter = ({activeCategory, onCategoryChange}: CategoryFilterProps) => {
