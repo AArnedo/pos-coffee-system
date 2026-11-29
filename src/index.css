@@ -47,7 +47,7 @@
 /* Estilos base globales */
 @layer base {
   body {
-    @apply bg-canvas font-sans text-ink antialiased;
+    @apply bg-cafe-bg font-sans text-ink antialiased;
   }
 
   button {
