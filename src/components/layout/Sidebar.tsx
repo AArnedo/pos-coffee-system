@@ -6,7 +6,7 @@ import { IoSunnyOutline } from "react-icons/io5";
 
 export const Sidebar = () => {
   return (
-    <div className="w-22 flex flex-col justify-between items-center py-10">
+    <div className="w-22 shrink-0 flex flex-col justify-between items-center py-10">
         <div>
             <button className="bg-ink text-canvas rounded-2xl size-12 flex justify-center items-center">
                 <PiCoffee size={22}/>

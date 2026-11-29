@@ -7,12 +7,12 @@ type CategoryFilterProps = {
 
 export const CategoryFilter = ({activeCategory, onCategoryChange}: CategoryFilterProps) => {
   return (
-    <div className='w-full flex gap-6 p-2'>
+    <div className='w-full flex flex-wrap gap-6 p-2'>
         {categories.map((category) =>(
           <button 
           key={category.id}
           type='button' 
-          className={`border border-ink px-4 py-2 rounded-4xl ${category.id === activeCategory ? 'bg-ink text-canvas' : 'bg-canvas'}`} 
+          className={`border border-ink px-4 py-2 rounded-4xl ${category.id === activeCategory ? 'bg-ink text-canvas' : 'bg-surface'}`} 
           onClick={() => onCategoryChange(category.id)}
           >
             {category.label}
