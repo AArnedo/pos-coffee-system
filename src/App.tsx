@@ -6,6 +6,7 @@ import { CategoryFilter } from './components/products/CategoryFilter'
 import type { CategoryId } from './data/categories'
 import { ProductGrid } from './components/products/ProductGrid'
 import { ModifierPanel } from './components/products/ModifierPanel'
+import { OrderPanel } from './components/order/OrderPanel'
  
 function App() {
 
@@ -24,8 +25,8 @@ function App() {
         <ModifierPanel />
       </section>
       </main>
-      <aside className='w-96 shrink-0 bg-surface shadow-panel rounded-2xl m-8'>
-
+      <aside className='w-96 shrink-0 p-4 bg-surface shadow-panel rounded-2xl m-4'>
+        <OrderPanel/>
       </aside>
     </div>
   )

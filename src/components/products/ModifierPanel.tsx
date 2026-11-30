@@ -2,8 +2,8 @@ export const ModifierPanel = () => {
   return (
     <div className="flex items-center gap-6 bg-surface px-8 py-4 rounded-2xl">
         <div className="flex flex-col gap-2">
-            <span className="text-xs uppercase">Personalizar</span>
-            <span className="text-ink text-md font-bold">Flat White</span>
+            <span className="text-xs font-light uppercase">Personalizar</span>
+            <span className="text-ink text-lg font-bold">Flat White</span>
         </div>
         <div className="flex flex-wrap gap-2">
             <button className="px-4 py-2 border border-line rounded-2xl text-sm">Entera</button>
